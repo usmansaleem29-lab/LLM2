@@ -1,0 +1,22 @@
+{
+  "name": "groq-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A ChatGPT-style chatbot powered by the Groq API, ready for Vercel.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "remark-gfm": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
